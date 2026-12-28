@@ -5,16 +5,20 @@ const sideMenu = document.getElementById("side-menu");
 const menuOverlay = document.getElementById("menuOverlay");
 const welcomeBanner = document.getElementById("welcomeBanner");
 
+// OPEN MENU
 function openMenu() {
   if (!sideMenu) return;
+
   sideMenu.classList.add("open");
   menuOverlay.classList.add("visible");
   menuToggle.setAttribute("aria-expanded", "true");
   document.body.style.overflow = "hidden";
 }
 
+// CLOSE MENU
 function closeMenu() {
   if (!sideMenu) return;
+
   sideMenu.classList.remove("open");
   menuOverlay.classList.remove("visible");
   menuToggle.setAttribute("aria-expanded", "false");
@@ -35,14 +39,17 @@ document.addEventListener("keydown", event => {
   if (event.key === "Escape") closeMenu();
 });
 
+// WELCOME BANNER
 function updateWelcomeBanner() {
   if (!welcomeBanner) return;
+
   welcomeBanner.classList.toggle("hidden", window.scrollY > 80);
 }
 
 window.addEventListener("scroll", updateWelcomeBanner);
 updateWelcomeBanner();
 
+// CONTACT FORM
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {

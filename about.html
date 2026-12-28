@@ -4,68 +4,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08090b">
   <title>About Us | Black Diamond Studios</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
-    <a class="brand-name" href="index.html">BDS<span>.</span></a>
+    <a href="index.html" class="brand">BDS.</a>
 
     <button class="menu-toggle" id="menuToggle"
-      aria-label="Open navigation" aria-expanded="false"
-      aria-controls="side-menu">
+      aria-label="Open menu" aria-expanded="false">
       <span></span>
       <span></span>
       <span></span>
     </button>
   </header>
 
-  <div class="menu-overlay" id="menuOverlay"></div>
-
   <nav class="side-menu" id="side-menu">
-    <button class="menu-close" id="menuClose" aria-label="Close menu">×</button>
-    <p class="menu-label">NAVIGATION</p>
+    <button class="menu-close" id="menuClose" aria-label="Close menu">
+      &times;
+    </button>
+
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
     <a href="index.html#prices">Prices</a>
+    <a href="index.html#coming-soon">Coming Soon</a>
     <a href="index.html#contact">Contact Us</a>
   </nav>
 
+  <div class="menu-overlay" id="menuOverlay"></div>
+
   <main>
-    <section class="hero page-hero">
-      <p class="eyebrow">GET TO KNOW US</p>
-      <h1>ABOUT <span>US</span></h1>
+    <section class="page-hero">
+      <p class="section-label">GET TO KNOW US</p>
+      <h1>ABOUT US</h1>
     </section>
 
-    <section class="content-section about-content">
+    <section class="about-content">
       <p>
         Black Diamond Studios is an advertisement production team here to
         meet your needs. Our main goal is to make <em>your</em> video clips
-        into a high quality advertisement film. With our awesome team,
-        we can get your clip edited and ready in a short amount of time.
+        into a high quality advertisement film. With our awesome team, we
+        can get your clip edited and ready in a short amount of time.
       </p>
-      <a class="primary-button" href="index.html#contact">WORK WITH US</a>
+
+      <a href="index.html" class="main-button"
+         style="margin-top: 35px;">BACK TO HOME</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="footer-brand">BLACK DIAMOND STUDIOS</p>
-    <p>
-      <a href="mailto:blackdiamondstudios0@gmail.com">
-        blackdiamondstudios0@gmail.com
-      </a>
-    </p>
-    <p>
-      <a href="https://www.instagram.com/blackdiamond.studios/"
-        target="_blank" rel="noopener noreferrer">
-        @blackdiamond.studios
-      </a>
-    </p>
+    <a href="index.html" class="footer-brand">BDS.</a>
+    <p>Black Diamond Studios</p>
+    <a href="mailto:blackdiamondstudios0@gmail.com">
+      blackdiamondstudios0@gmail.com
+    </a>
+    <a href="https://www.instagram.com/blackdiamond.studios/"
+       target="_blank" rel="noopener noreferrer">
+      Instagram
+    </a>
     <p class="copyright">© 2026 Black Diamond Studios. All rights reserved.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

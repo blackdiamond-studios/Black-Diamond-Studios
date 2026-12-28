@@ -4,56 +4,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08090b">
-  <meta name="description" content="Black Diamond Studios - high-quality advertisement production.">
-  <title>Black Diamond Studios | BDS</title>
+  <title>Black Diamond Studios</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
 
   <div class="welcome-banner" id="welcomeBanner">
-    <span>WELCOME TO BLACK DIAMOND STUDIOS</span>
+    WELCOME TO BLACK DIAMOND STUDIOS
   </div>
 
   <header class="site-header">
-    <a class="brand-name" href="index.html">BDS<span>.</span></a>
+    <a href="index.html" class="brand">BDS.</a>
 
     <button class="menu-toggle" id="menuToggle"
-      aria-label="Open navigation" aria-expanded="false"
-      aria-controls="side-menu">
+      aria-label="Open menu" aria-expanded="false">
       <span></span>
       <span></span>
       <span></span>
     </button>
   </header>
 
-  <div class="menu-overlay" id="menuOverlay"></div>
-
   <nav class="side-menu" id="side-menu">
-    <button class="menu-close" id="menuClose" aria-label="Close menu">×</button>
-    <p class="menu-label">NAVIGATION</p>
+    <button class="menu-close" id="menuClose" aria-label="Close menu">
+      &times;
+    </button>
+
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
-    <a href="#story">Our Story</a>
     <a href="#prices">Prices</a>
     <a href="#coming-soon">Coming Soon</a>
     <a href="#contact">Contact Us</a>
   </nav>
 
+  <div class="menu-overlay" id="menuOverlay"></div>
+
   <main>
     <section class="hero">
-      <p class="eyebrow">CREATIVE. PRECISE. PROFESSIONAL.</p>
+      <p class="eyebrow">CREATIVE. PROFESSIONAL. PRECISE.</p>
       <h1>BLACK DIAMOND<br><span>STUDIOS</span></h1>
       <p class="hero-description">
-        Turning your vision into high-quality advertisement films.
+        Turning your clips into high-quality advertisements.
       </p>
-      <a class="primary-button" href="#contact">WORK WITH US</a>
+      <a href="#contact" class="main-button">GET IN TOUCH</a>
     </section>
 
     <section class="content-section story-section" id="story">
-      <p class="eyebrow">WHERE IT ALL BEGAN</p>
-      <h2>Our <span>Story</span></h2>
+      <p class="section-label">OUR BEGINNING</p>
+      <h2>Our Story</h2>
+      <div class="section-line"></div>
       <p>
         Black Diamond Studios was founded by our visionary leader Zakariya,
         alongside his best friend and editor, Daniyal. Black Diamond Studios
@@ -67,53 +65,55 @@
     </section>
 
     <section class="content-section prices-section" id="prices">
-      <p class="eyebrow">OUR SERVICES</p>
-      <h2>Our <span>Prices</span></h2>
+      <p class="section-label">OUR SERVICES</p>
+      <h2>Prices</h2>
+      <div class="section-line"></div>
 
       <div class="price-grid">
         <article class="price-card">
-          <p class="price-category">SHORT REEL COMMERCIAL</p>
-          <h3>5–10 Seconds</h3>
+          <h3>Short Reel Commercial</h3>
+          <p class="duration">5–10 seconds</p>
           <p class="price">$24.99</p>
-          <p class="monthly">Monthly Deal: <strong>$79.99</strong></p>
+          <p class="monthly">Monthly Deal: $79.99</p>
         </article>
 
         <article class="price-card">
-          <p class="price-category">SHORT REEL COMMERCIAL</p>
-          <h3>30–45 Seconds</h3>
+          <h3>Short Reel Commercial</h3>
+          <p class="duration">30–45 seconds</p>
           <p class="price">$49.99</p>
-          <p class="monthly">Monthly Deal: <strong>$179.99</strong></p>
+          <p class="monthly">Monthly Deal: $179.99</p>
         </article>
 
         <article class="price-card">
-          <p class="price-category">FULL COMMERCIAL</p>
-          <h3>50–60 Seconds</h3>
+          <h3>Full Commercial</h3>
+          <p class="duration">50–60 seconds</p>
           <p class="price">$499.99</p>
-          <p class="monthly">Monthly Deal: <strong>$1,799.99</strong></p>
+          <p class="monthly">Monthly Deal: $1,799.99</p>
         </article>
       </div>
     </section>
 
     <section class="content-section coming-soon-section" id="coming-soon">
-      <p class="eyebrow">WHAT'S NEXT?</p>
-      <h2>Coming <span>Soon...</span></h2>
+      <p class="section-label">WHAT'S NEXT?</p>
+      <h2>Coming Soon...</h2>
+      <div class="section-line"></div>
       <p>
-        Soon, Black Diamond Studios will have Video Advertising!
-        Instead of just editing your videos, we will be expanding
-        and even advertising <em>your</em> videos on our end,
-        doing all of the heavy lifting for you. Stay tuned!
+        Soon, Black Diamond Studios will have Video Advertising! Instead of
+        just editing your videos, we will be expanding and even advertising
+        <em>your</em> videos on our end, doing all of the heavy lifting for
+        you. Stay tuned!
       </p>
     </section>
 
-    <section class="content-section form-section" id="contact">
-      <p class="eyebrow">LET'S CREATE SOMETHING</p>
-      <h2>Submit a <span>Form</span></h2>
-      <p class="section-intro">
-        Tell us a little about your project and our team will be in touch.
+    <section class="content-section contact-section" id="contact">
+      <p class="section-label">LET'S WORK TOGETHER</p>
+      <h2>Contact Us</h2>
+      <div class="section-line"></div>
+      <p class="contact-intro">
+        Have a project in mind? Send us the details below.
       </p>
 
       <form class="contact-form" id="contactForm">
-
         <div class="form-row">
           <div class="form-group">
             <label for="firstName">First Name</label>
@@ -137,35 +137,28 @@
         </div>
 
         <div class="form-group">
-          <label for="reason">Reasoning / Project Details</label>
-          <textarea id="reason" name="Project Details" rows="5"
-            placeholder="Tell us what you're looking for..." required></textarea>
+          <label for="details">Reasoning / Project Details</label>
+          <textarea id="details" name="Project Details" rows="6" required></textarea>
         </div>
 
-        <button type="submit" class="primary-button submit-button">
-          SUBMIT FORM
-        </button>
+        <button type="submit" class="main-button">SUBMIT INQUIRY</button>
       </form>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="footer-brand">BLACK DIAMOND STUDIOS</p>
-    <p>
-      Email:
-      <a href="mailto:blackdiamondstudios0@gmail.com">
-        blackdiamondstudios0@gmail.com
-      </a>
-    </p>
-    <p>
-      Instagram:
-      <a href="https://www.instagram.com/blackdiamond.studios/"
-        target="_blank" rel="noopener noreferrer">
-        @blackdiamond.studios
-      </a>
-    </p>
+    <a href="index.html" class="footer-brand">BDS.</a>
+    <p>Black Diamond Studios</p>
+    <a href="mailto:blackdiamondstudios0@gmail.com">
+      blackdiamondstudios0@gmail.com
+    </a>
+    <a href="https://www.instagram.com/blackdiamond.studios/"
+       target="_blank" rel="noopener noreferrer">
+      Instagram
+    </a>
     <p class="copyright">© 2026 Black Diamond Studios. All rights reserved.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
